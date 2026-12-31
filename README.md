@@ -4,8 +4,7 @@
 
 🌱 I'm currently working on a _multi-phase project_ that involves designing and **building a RISC-V processor from scratch**, developing a SoC around it, and using it as the foundation for several other projects, notably :
   - a lightweight **game console**,
-  - a **digital synthesizer**,
-  - an audio mixing console.
+  - a **digital synthesizer**.
 
 Beyond these initial projects, I plan to further improve the processor's performance (pipelining, branch prediction, etc), develop custom extensions, and eventually make it capable of **running a lightweight Linux distribution**.
 
