@@ -1,4 +1,4 @@
-👋 Hi! I'm Joe.
+👋 Hi! My name is Ant.
 
 👀 I’m interested in **digital chip design**, **FPGA** development for **performance oriented applications** and embedded systems in general.
 
