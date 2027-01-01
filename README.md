@@ -8,7 +8,7 @@ Beyond these initial projects, I plan to further improve the processor's perform
 
 The _ultimate goal_ of this project is to **build a Software-Defined Radio (SDR)** 📻 based on the processor and SoC developed throughout these different phases.
 
-📫 Feel free to reach out: @whitney
+📫 Feel free to reach out.
 
 <!---
 Finsch/Finsch is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
